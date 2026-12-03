@@ -20,6 +20,9 @@ Building intelligent applications, AI-powered developer tools, and scalable back
 <a href="mailto:kushagra.yadav0305@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+<a href="https://leetcode.com/u/Kushagrakiit3604/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
 
 </div>
 
@@ -154,6 +157,20 @@ A machine learning and deep learning project focused on knee arthritis detection
 
 ---
 
+## 🧑‍💻 LeetCode Profile
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Kushagrakiit3604/">
+  <img src="https://img.shields.io/badge/LeetCode-KushagraKIIT3604-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
+</a>
+
+**Practicing Data Structures & Algorithms and improving problem-solving skills.**
+
+</div>
+
+---
+
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, learning new technologies and exploring opportunities in AI, Generative AI and Backend Development.
@@ -161,6 +178,7 @@ I'm always interested in connecting with developers, learning new technologies a
 - 💼 LinkedIn: [Kushagra Yadav](https://www.linkedin.com/in/kushagra-yadav-26b957266/)
 - 📧 Email: [kushagra.yadav0305@gmail.com](mailto:kushagra.yadav0305@gmail.com)
 - 🐙 GitHub: [@KushagraYadav03](https://github.com/KushagraYadav03)
+- 🧑‍💻 LeetCode: [KushagraKIIT3604](https://leetcode.com/u/Kushagrakiit3604/)
 
 <div align="center">
 
