@@ -1,6 +1,3 @@
-
-<div align="center">
-
 # Hi, I'm Kushagra Yadav 👋
 
 ### AI Engineer | GenAI Developer | Backend Developer
@@ -10,6 +7,8 @@
 📊 **CGPA: 8.29/10**
 
 Building intelligent applications, AI-powered developer tools, and scalable backend systems.
+
+<div align="center">
 
 <a href="https://github.com/KushagraYadav03">
   <img src="https://img.shields.io/badge/GitHub-KushagraYadav03-181717?style=for-the-badge&logo=github" alt="GitHub"/>
@@ -107,6 +106,8 @@ An AI-powered developer tool designed to analyze GitHub repositories, understand
 
 **Tech Stack:** Python, FastAPI, Gemini, LangGraph, Qdrant, FastEmbed, Tree-sitter, Docker.
 
+**GitHub:** [RepoPilot AI](https://github.com/KushagraYadav03/RepoPilot-AI)
+
 ---
 
 ### 2. Knee Arthritis Detection
@@ -124,6 +125,27 @@ A machine learning and deep learning project focused on knee arthritis detection
 - Model evaluation and performance comparison.
 
 **Tech Stack:** Python, TensorFlow, Keras, Scikit-learn, CNN, SVM, Random Forest, XGBoost, Explainable AI.
+
+---
+
+### 3. DocuMind
+
+**Document Intelligence & Search System**
+
+An intelligent document management and search application that enables users to store, manage, and retrieve relevant documents using keyword-based and natural-language queries.
+
+**Key Features**
+
+- Document CRUD operations.
+- Keyword-based search with relevance ranking.
+- Natural-language query processing.
+- Ranked document retrieval with relevance scores.
+- RESTful APIs and simple user interface.
+- Input validation and error handling.
+
+**Tech Stack:** Python, FastAPI, SQLAlchemy, Scikit-learn, REST APIs.
+
+**GitHub:** [DocuMind Repository](https://github.com/KushagraYadav03/DocuMind)
 
 ---
 
