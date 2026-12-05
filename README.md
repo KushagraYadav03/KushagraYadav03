@@ -75,6 +75,14 @@ Building intelligent applications, AI-powered developer tools, and scalable back
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
 </p>
 
+### Streaming & Messaging
+
+<p>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
 ### Databases & Tools
 
 <p>
@@ -110,21 +118,26 @@ An AI-powered developer tool designed to analyze GitHub repositories, understand
 
 ---
 
-### 2. Knee Arthritis Detection
+### 2. Real-Time AI Fraud Detection
 
-**Machine Learning & Deep Learning Based Classification**
+**Event-Driven Machine Learning-Based Fraud Detection System**
 
-A machine learning and deep learning project focused on knee arthritis detection and classification using medical imaging data.
+An end-to-end fraud detection pipeline that simulates financial transactions, streams them through Apache Kafka, predicts potentially fraudulent transactions using a Machine Learning model and provides live monitoring.
 
 **Key Features**
 
-- CNN-based image classification.
-- Explainable AI for model interpretability.
-- SVM and Random Forest implementations.
-- XGBoost-based classification.
-- Model evaluation and performance comparison.
+- Synthetic transaction dataset generation.
+- Real-time transaction streaming using Apache Kafka.
+- Random Forest-based fraud prediction using Scikit-learn.
+- Kafka producer and consumer architecture.
+- Redis-based transaction and prediction storage.
+- FastAPI endpoints for transaction data and fraud summaries.
+- Streamlit dashboard for live transaction monitoring and fraud alerts.
+- Docker Compose-based Kafka and Redis infrastructure.
 
-**Tech Stack:** Python, TensorFlow, Keras, Scikit-learn, CNN, SVM, Random Forest, XGBoost, Explainable AI.
+**Tech Stack:** Python, Apache Kafka, Redis, Scikit-learn, Random Forest, FastAPI, Streamlit, Docker, Pandas.
+
+**GitHub:** [Real-Time AI Fraud Detection](https://github.com/KushagraYadav03/Real-Time-AI-Fraud-Detection)
 
 ---
 
@@ -146,6 +159,24 @@ An intelligent document management and search application that enables users to 
 **Tech Stack:** Python, FastAPI, SQLAlchemy, Scikit-learn, REST APIs.
 
 **GitHub:** [DocuMind Repository](https://github.com/KushagraYadav03/DocuMind)
+
+---
+
+### 4. Knee Arthritis Detection
+
+**Machine Learning & Deep Learning Based Classification**
+
+A machine learning and deep learning project focused on knee arthritis detection and classification using medical imaging data.
+
+**Key Features**
+
+- CNN-based image classification.
+- Explainable AI for model interpretability.
+- SVM and Random Forest implementations.
+- XGBoost-based classification.
+- Model evaluation and performance comparison.
+
+**Tech Stack:** Python, TensorFlow, Keras, Scikit-learn, CNN, SVM, Random Forest, XGBoost, Explainable AI.
 
 ---
 
