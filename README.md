@@ -35,7 +35,7 @@ Building intelligent applications, AI-powered developer tools, autonomous AI sys
 - 🧠 Building AI applications using RAG, LLMs, embeddings and vector databases.
 - ⚙️ Developing REST APIs and backend services using Python and FastAPI.
 - 🔍 Interested in code intelligence, information retrieval and Machine Learning.
-- 🚀 Building enterprise AI platforms, predictive infrastructure systems and intelligent developer tools.
+- 🚀 Building AI engineering platforms, predictive infrastructure systems and intelligent developer tools.
 - 💡 Passionate about solving real-world problems through technology.
 
 ---
@@ -80,6 +80,16 @@ Building intelligent applications, AI-powered developer tools, autonomous AI sys
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
   <img src="https://img.shields.io/badge/Optuna-Optimization-3776AB?style=for-the-badge" alt="Optuna"/>
   <img src="https://img.shields.io/badge/SHAP-Model_Explainability-4B8BBE?style=for-the-badge" alt="SHAP"/>
+</p>
+
+### Automation & Agent Workflows
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-7B61FF?style=for-the-badge" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/A2A-Agent_Communication-6246EA?style=for-the-badge" alt="A2A"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/vLLM-Local_Inference-3776AB?style=for-the-badge" alt="vLLM"/>
 </p>
 
 ### Streaming & Messaging
@@ -130,30 +140,45 @@ Building intelligent applications, AI-powered developer tools, autonomous AI sys
 
 ### 1. AstraOS
 
-**Autonomous Enterprise AI Operating System**
+**Modular AI Engineering and Automation Platform**
 
-A unified, open-source enterprise AI engineering platform that brings together AI model development, training, inference, agent orchestration, RAG, cloud deployment, cybersecurity, and observability into a single platform.
+AstraOS is a local-first, modular AI engineering and automation platform designed to bring multiple AI development, experimentation, orchestration, infrastructure, and monitoring capabilities into a unified dashboard.
+
+Built with React, TypeScript, Python, and FastAPI, it provides an integrated environment for exploring modern AI engineering workflows without depending entirely on paid cloud APIs or external AI services.
 
 **Key Features**
 
-- 15 integrated enterprise AI modules.
-- 22 relational database entities with automated initialization.
-- AI Model Studio covering GPT, BERT, Vision Transformers, MoE, Mamba, Diffusion, VAE, GAN, and JEPA.
-- Model training and fine-tuning with SFT, LoRA, QLoRA, DPO, GRPO, RLHF/RLVR and Knowledge Distillation.
-- Advanced inference engine with model routing, semantic caching, speculative decoding, and KV cache estimation.
-- Context engineering and AI memory management.
-- Enterprise RAG with hybrid BM25 + TF-IDF search, reranking, GraphRAG and cited Q&A.
-- Multi-agent orchestration with 8 specialized agents and human-in-the-loop approval.
-- LangGraph StateGraph, MCP JSON-RPC 2.0 and A2A agent communication.
-- REST, GraphQL, gRPC and asynchronous API management.
-- Docker, Kubernetes and cloud deployment support.
-- Prometheus metrics, Grafana dashboards and OpenTelemetry observability.
-- AI evaluation, reliability benchmarks and LLM-as-a-Judge.
-- Cybersecurity center with OWASP Top 10 scanning and prompt-injection protection.
-- Enterprise IAM with JWT authentication, RBAC, OIDC and audit logging.
-- Unified React + TypeScript enterprise dashboard.
+- Unified AI engineering dashboard with modular architecture.
+- AI Model Studio for exploring Transformer, GPT, BERT, ViT, MoE, Mamba, Diffusion, VAE and GAN architectures.
+- Training and Fine-Tuning Lab covering SFT, LoRA, QLoRA, DPO, GRPO and Knowledge Distillation workflows.
+- Configurable local LLM inference pathways through Ollama, vLLM and Hugging Face Transformers.
+- Context Engineering and Memory Engine supporting short-term, long-term, episodic and semantic memory concepts.
+- RAG Engine with document ingestion, text chunking, embeddings, hybrid search, reranking, GraphRAG-style retrieval and cited answers.
+- Agent Studio for task decomposition, specialized agents, tool integration and multi-step orchestration.
+- LangGraph workflow orchestration and MCP-related tool integration concepts.
+- A2A communication concepts and human-in-the-loop approval mechanisms.
+- API Management supporting REST, GraphQL, gRPC and event-driven integration concepts.
+- Self-hosted n8n integration pathway for workflow automation.
+- Cloud and Deployment Center with Docker, Kubernetes, AWS, Azure and Google Cloud configuration generation.
+- Distributed Systems Lab for load balancing, circuit breakers and fault-tolerance demonstrations.
+- Observability Center with Prometheus, Grafana and OpenTelemetry-related configurations.
+- AI evaluation, model benchmarking and reliability workflows.
+- Cybersecurity Center with static security checks and prompt-injection guardrail demonstrations.
+- IAM capabilities covering JWT authentication, RBAC, permissions and audit logging.
+- Local-first data layer using SQLite with optional PostgreSQL, Qdrant and Redis integrations.
 
-**Tech Stack:** Python, FastAPI, SQLAlchemy, React.js, TypeScript, Vite, LangGraph, MCP, GraphRAG, PostgreSQL, SQLite, Qdrant, Redis, Keycloak, Docker, Kubernetes, Prometheus, Grafana.
+**Architecture**
+
+- Frontend: React.js, TypeScript, Vite.
+- Backend: Python, FastAPI.
+- Database: SQLite, PostgreSQL.
+- Vector Database: Qdrant.
+- Caching: Redis.
+- Agent Orchestration: LangGraph.
+- Model Integration: Ollama, vLLM, Hugging Face Transformers.
+- Automation: Self-hosted n8n.
+- Infrastructure: Docker, Kubernetes.
+- Monitoring: Prometheus, Grafana, OpenTelemetry.
 
 **GitHub:** [AstraOS Repository](https://github.com/KushagraYadav03/AstraOS)
 
@@ -173,7 +198,7 @@ An AI-powered infrastructure monitoring and predictive incident management platf
 - Chronological 80/20 backtesting and time-series cross-validation.
 - Optuna-based hyperparameter optimization and probability calibration.
 - SHAP-based model explanations and feature importance analysis.
-- Model drift detection and automated scheduled retraining.
+- Model drift detection and scheduled retraining workflows.
 - Gemini-powered incident investigation using LangGraph.
 - Prometheus metrics collection and Alertmanager integration.
 - Grafana dashboards for infrastructure monitoring.
@@ -246,33 +271,17 @@ An intelligent document management and search application that enables users to 
 **Key Features**
 
 - Document CRUD operations.
+- Weighted TF-IDF-based relevance scoring.
 - Keyword-based search with relevance ranking.
 - Natural-language query processing.
+- Document discovery and recommendation.
 - Ranked document retrieval with relevance scores.
-- RESTful APIs and simple user interface.
+- RESTful APIs and user interface.
 - Input validation and error handling.
 
 **Tech Stack:** Python, FastAPI, SQLAlchemy, SQLite, Scikit-learn, TF-IDF, REST APIs.
 
 **GitHub:** [DocuMind Repository](https://github.com/KushagraYadav03/DocuMind)
-
----
-
-### 6. Knee Arthritis Detection
-
-**Machine Learning & Deep Learning Based Classification**
-
-A machine learning and deep learning project focused on knee arthritis detection and classification using medical imaging data.
-
-**Key Features**
-
-- CNN-based image classification.
-- Explainable AI for model interpretability.
-- SVM and Random Forest implementations.
-- XGBoost-based classification.
-- Model evaluation and performance comparison.
-
-**Tech Stack:** Python, TensorFlow, Keras, Scikit-learn, CNN, SVM, Random Forest, XGBoost, Explainable AI.
 
 ---
 
