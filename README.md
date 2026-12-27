@@ -6,14 +6,14 @@
 
 📊 **CGPA: 8.29/10**
 
-Building intelligent applications, AI-powered developer tools, and scalable backend systems.
+Building intelligent applications, AI-powered developer tools, autonomous AI systems, and scalable backend infrastructure.
 
 <div align="center">
 
 <a href="https://github.com/KushagraYadav03">
   <img src="https://img.shields.io/badge/GitHub-KushagraYadav03-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/in/kushagra-yadav-26b957266/">
+<a href="https://www.linkedin.com/in/kushagra-yadav-26b95726/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
 <a href="mailto:kushagra.yadav0305@gmail.com">
@@ -31,11 +31,12 @@ Building intelligent applications, AI-powered developer tools, and scalable back
 
 - 🎓 B.Tech (Honours) in Computer Science & Engineering from **KIIT University (2026 Graduate)**.
 - 📊 Academic Performance: **8.29/10 CGPA**.
-- 🤖 Interested in Artificial Intelligence, Generative AI and Backend Engineering.
+- 🤖 Interested in Artificial Intelligence, Generative AI, Agentic AI and Backend Engineering.
 - 🧠 Building AI applications using RAG, LLMs, embeddings and vector databases.
 - ⚙️ Developing REST APIs and backend services using Python and FastAPI.
 - 🔍 Interested in code intelligence, information retrieval and Machine Learning.
-- 🚀 Passionate about solving real-world problems through technology.
+- 🚀 Building enterprise AI platforms, predictive infrastructure systems and intelligent developer tools.
+- 💡 Passionate about solving real-world problems through technology.
 
 ---
 
@@ -47,6 +48,7 @@ Building intelligent applications, AI-powered developer tools, and scalable back
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 </p>
 
@@ -58,9 +60,10 @@ Building intelligent applications, AI-powered developer tools, and scalable back
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" alt="SQLAlchemy"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"/>
 </p>
 
-### AI / GenAI / Machine Learning
+### AI / GenAI / Agentic AI / Machine Learning
 
 <p>
   <img src="https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge" alt="Generative AI"/>
@@ -68,11 +71,15 @@ Building intelligent applications, AI-powered developer tools, and scalable back
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph"/>
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge" alt="Claude API"/>
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-6246EA?style=for-the-badge" alt="MCP"/>
   <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant"/>
   <img src="https://img.shields.io/badge/FastEmbed-3776AB?style=for-the-badge" alt="FastEmbed"/>
+  <img src="https://img.shields.io/badge/GraphRAG-Enterprise_RAG-6C63FF?style=for-the-badge" alt="GraphRAG"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Optuna-Optimization-3776AB?style=for-the-badge" alt="Optuna"/>
+  <img src="https://img.shields.io/badge/SHAP-Model_Explainability-4B8BBE?style=for-the-badge" alt="SHAP"/>
 </p>
 
 ### Streaming & Messaging
@@ -83,11 +90,35 @@ Building intelligent applications, AI-powered developer tools, and scalable back
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI"/>
+</p>
+
+### Cloud, DevOps & Observability
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="AWS EC2"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Loki-F4A261?style=for-the-badge" alt="Loki"/>
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/>
+  <img src="https://img.shields.io/badge/Alloy-FF6F00?style=for-the-badge" alt="Grafana Alloy"/>
+</p>
+
 ### Databases & Tools
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Tree--sitter-4B8BBE?style=for-the-badge" alt="Tree-sitter"/>
@@ -97,7 +128,69 @@ Building intelligent applications, AI-powered developer tools, and scalable back
 
 ## 🚀 Featured Projects
 
-### 1. RepoPilot AI
+### 1. AstraOS
+
+**Autonomous Enterprise AI Operating System**
+
+A unified, open-source enterprise AI engineering platform that brings together AI model development, training, inference, agent orchestration, RAG, cloud deployment, cybersecurity, and observability into a single platform.
+
+**Key Features**
+
+- 15 integrated enterprise AI modules.
+- 22 relational database entities with automated initialization.
+- AI Model Studio covering GPT, BERT, Vision Transformers, MoE, Mamba, Diffusion, VAE, GAN, and JEPA.
+- Model training and fine-tuning with SFT, LoRA, QLoRA, DPO, GRPO, RLHF/RLVR and Knowledge Distillation.
+- Advanced inference engine with model routing, semantic caching, speculative decoding, and KV cache estimation.
+- Context engineering and AI memory management.
+- Enterprise RAG with hybrid BM25 + TF-IDF search, reranking, GraphRAG and cited Q&A.
+- Multi-agent orchestration with 8 specialized agents and human-in-the-loop approval.
+- LangGraph StateGraph, MCP JSON-RPC 2.0 and A2A agent communication.
+- REST, GraphQL, gRPC and asynchronous API management.
+- Docker, Kubernetes and cloud deployment support.
+- Prometheus metrics, Grafana dashboards and OpenTelemetry observability.
+- AI evaluation, reliability benchmarks and LLM-as-a-Judge.
+- Cybersecurity center with OWASP Top 10 scanning and prompt-injection protection.
+- Enterprise IAM with JWT authentication, RBAC, OIDC and audit logging.
+- Unified React + TypeScript enterprise dashboard.
+
+**Tech Stack:** Python, FastAPI, SQLAlchemy, React.js, TypeScript, Vite, LangGraph, MCP, GraphRAG, PostgreSQL, SQLite, Qdrant, Redis, Keycloak, Docker, Kubernetes, Prometheus, Grafana.
+
+**GitHub:** [AstraOS Repository](https://github.com/KushagraYadav03/AstraOS)
+
+---
+
+### 2. CloudPilot AI
+
+**Predictive Infrastructure Incident Platform**
+
+An AI-powered infrastructure monitoring and predictive incident management platform that monitors system health, forecasts potential infrastructure failures, investigates incidents using Gemini and LangGraph, and supports controlled human-approved remediation.
+
+**Key Features**
+
+- Real-time CPU, memory, disk and application health monitoring.
+- Predictive incident forecasting with a 15-minute prediction horizon.
+- Machine Learning models including Logistic Regression, Random Forest, HistGradientBoosting and optional XGBoost.
+- Chronological 80/20 backtesting and time-series cross-validation.
+- Optuna-based hyperparameter optimization and probability calibration.
+- SHAP-based model explanations and feature importance analysis.
+- Model drift detection and automated scheduled retraining.
+- Gemini-powered incident investigation using LangGraph.
+- Prometheus metrics collection and Alertmanager integration.
+- Grafana dashboards for infrastructure monitoring.
+- Loki and Grafana Alloy for centralized log monitoring.
+- Node Exporter and cAdvisor for host and container metrics.
+- AWS EC2 and CloudWatch integration.
+- AWS Systems Manager-based controlled remediation with human approval.
+- FastAPI backend with Streamlit monitoring dashboard.
+- Docker Compose infrastructure and GitHub Actions CI/CD.
+
+**Tech Stack:** Python, FastAPI, Gemini API, LangGraph, Scikit-learn, XGBoost, Optuna, SHAP, PostgreSQL, Prometheus, Grafana, Loki, Alloy, Alertmanager, Docker, AWS EC2, CloudWatch, AWS SSM, GitHub Actions.
+
+**GitHub:** [CloudPilot AI Repository](https://github.com/KushagraYadav03/CloudPilot-AI)
+
+---
+
+### 3. RepoPilot AI
 
 **AI-Powered GitHub Repository Analysis & Code Review Assistant**
 
@@ -111,14 +204,17 @@ An AI-powered developer tool designed to analyze GitHub repositories, understand
 - Automated test generation.
 - AI-powered patch generation and validation.
 - Isolated Docker-based test execution sandbox.
+- LangGraph-powered multi-stage AI workflow.
+- Vector search using Qdrant and local code embeddings.
+- Repository-aware code understanding using Tree-sitter.
 
-**Tech Stack:** Python, FastAPI, Gemini, LangGraph, Qdrant, FastEmbed, Tree-sitter, Docker.
+**Tech Stack:** Python, FastAPI, Gemini, LangGraph, Qdrant, FastEmbed, Tree-sitter, PostgreSQL, Docker.
 
-**GitHub:** [RepoPilot AI](https://github.com/KushagraYadav03/RepoPilot-AI)
+**GitHub:** [RepoPilot AI Repository](https://github.com/KushagraYadav03/RepoPilot-AI)
 
 ---
 
-### 2. Real-Time AI Fraud Detection
+### 4. Real-Time AI Fraud Detection
 
 **Event-Driven Machine Learning-Based Fraud Detection System**
 
@@ -141,7 +237,7 @@ An end-to-end fraud detection pipeline that simulates financial transactions, st
 
 ---
 
-### 3. DocuMind
+### 5. DocuMind
 
 **Document Intelligence & Search System**
 
@@ -156,13 +252,13 @@ An intelligent document management and search application that enables users to 
 - RESTful APIs and simple user interface.
 - Input validation and error handling.
 
-**Tech Stack:** Python, FastAPI, SQLAlchemy, Scikit-learn, REST APIs.
+**Tech Stack:** Python, FastAPI, SQLAlchemy, SQLite, Scikit-learn, TF-IDF, REST APIs.
 
 **GitHub:** [DocuMind Repository](https://github.com/KushagraYadav03/DocuMind)
 
 ---
 
-### 4. Knee Arthritis Detection
+### 6. Knee Arthritis Detection
 
 **Machine Learning & Deep Learning Based Classification**
 
@@ -226,9 +322,9 @@ A machine learning and deep learning project focused on knee arthritis detection
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning new technologies and exploring opportunities in AI, Generative AI and Backend Development.
+I'm always interested in connecting with developers, learning new technologies and exploring opportunities in AI, Generative AI, Agentic AI and Backend Development.
 
-- 💼 LinkedIn: [Kushagra Yadav](https://www.linkedin.com/in/kushagra-yadav-26b957266/)
+- 💼 LinkedIn: [Kushagra Yadav](https://www.linkedin.com/in/kushagra-yadav-26b95726/)
 - 📧 Email: [kushagra.yadav0305@gmail.com](mailto:kushagra.yadav0305@gmail.com)
 - 🐙 GitHub: [@KushagraYadav03](https://github.com/KushagraYadav03)
 - 🧑‍💻 LeetCode: [KushagraKIIT3604](https://leetcode.com/u/Kushagrakiit3604/)
